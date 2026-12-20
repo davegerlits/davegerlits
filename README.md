@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @davegerlits
 - 👀 I’m interested in learning programming
-- 🌱 I’m currently learning how to use GitHum
+- 🌱 I’m currently learning how to use GitHub
 - 💞️ I’m looking to collaborate on nothing, yet. I'm too new
 - 📫 How to reach me davegerlits@gmail.com
 
