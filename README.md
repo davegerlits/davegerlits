@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @davegerlits
 - 👀 I’m interested in learning programming
 - 🌱 I’m currently learning how to use GitHub
-- 💞️ I’m looking to collaborate on nothing, yet. I'm too new
-- 📫 How to reach me davegerlits@gmail.com
+- 💞️ I’m looking to collaborate on StepGuide with Allison Sheridan
+- 📫 How to reach me: davegerlits@icloud.com
 
 <!---
 davegerlits/davegerlits is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
